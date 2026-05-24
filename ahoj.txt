@@ -1,2 +1,2 @@
-Ahoj, tady je textak a tohle bude pro merge ideální.
+Ahoj, tady je textak a tohle bude ideální.
 Přidávám druhy řádek.
