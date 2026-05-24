@@ -1,4 +1,1 @@
-Cau, tady je textak a tohle bude pro merge ideální.
-Přidávám druhy řdek.
-
-třeti řádek
+Ahoj, tady je textak.
